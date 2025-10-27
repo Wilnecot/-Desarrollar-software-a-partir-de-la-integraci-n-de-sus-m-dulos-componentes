@@ -1,0 +1,16 @@
+{
+  "name": "proyecto-web-ga8",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace @ga8/web run dev",
+    "build:web": "npm --workspace @ga8/web run build",
+    "test:web": "npm --workspace @ga8/web test",
+    "dev:api": "npm --workspace @ga8/api run dev",
+    "build:api": "npm --workspace @ga8/api run build",
+    "test:api": "npm --workspace @ga8/api test",
+    "lint": "npm --workspace @ga8/web run lint && npm --workspace @ga8/api run lint"
+  }
+}
